@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/Ivory Holidays - Classic.html"
+    }
+  ]
+}
